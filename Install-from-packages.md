@@ -28,9 +28,25 @@ Redhat / CentOS:
     sudo pip install --upgrade git+http://github.com/Socketubs/Ubik.git
     sudo useradd -m -d /opt/canopsis -s /bin/bash canopsis    
 
-## Daily
 
-### Installer
+
+## Installer
+
+### Stable (wait end of month)
+
+Download and install the installer (with ```canopsis``` user):
+
+    sudo su - canopsis
+	
+    mkdir tmp && cd tmp
+    wget http://repo.canopsis.org/stable/canopsis_installer.tgz
+    tar xfz canopsis_installer.tgz
+    cd canopsis_installer
+    
+    ./install.sh
+    exit
+
+### Daily
 
 Download and install the installer (with ```canopsis``` user):
 
@@ -44,7 +60,7 @@ Download and install the installer (with ```canopsis``` user):
     ./install.sh daily
     exit
     
-### Install Main packages
+## Install Main packages
 
 Install package ```cmaster``` (with ```canopsis``` user):
 
@@ -55,6 +71,6 @@ Install package ```cmaster``` (with ```canopsis``` user):
 
     ubik install cmaster
 
-### Start Canopsis
+## Start Canopsis
 
     hypcontrol start
