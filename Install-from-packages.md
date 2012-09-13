@@ -1,0 +1,57 @@
+
+## Requirements
+
+Debian 6, Ubuntu 12.04 LTS and CentOS 6 64 bits only.
+
+Debian Like:
+
+    sudo apt-get update
+    sudo apt-get install sudo uuid-runtime curl xvfb bzip2 libbz2-dev bc libevent-dev libxrender1 libfontconfig1 libltdl7 python-pip
+
+Redhat / CentOS:
+
+    sudo yum install wget make redhat-lsb gcc gcc-c++ zlib-devel ncurses-devel git python-setuptools
+    
+    ## Disable SELinux and Firewall
+    sudo setenforce 0
+    sudo chkconfig iptables off
+    sudo chkconfig ip6tables off
+    sudo chkconfig qpidd off
+    sudo service iptables stop
+    sudo service ip6tables stop
+    sudo service qpidd stop
+    
+    ## Install PIP
+    sudo easy_install pip
+
+## Environment
+
+    sudo pip install --upgrade git+http://github.com/Socketubs/Ubik.git
+    sudo useradd -m -d /opt/canopsis -s /bin/bash canopsis    
+
+## Daily
+
+### Installer
+
+Download and install the installer (with ```canopsis``` user):
+
+    sudo su - canopsis
+	
+    mkdir tmp && cd tmp
+    wget http://repo.canopsis.org/daily/canopsis_installer.tgz
+    tar xfz canopsis_installer.tgz
+    cd canopsis_installer
+    
+    ./install.sh daily
+    exit
+    
+### Install Main packages
+
+Install package ```cmaster``` (with ```canopsis``` user):
+
+    sudo su - canopsis
+
+    ubik update
+    ubik list
+
+    unik install cmaster
