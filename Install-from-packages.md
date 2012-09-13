@@ -1,4 +1,3 @@
-
 ## Requirements
 
 Debian 6, Ubuntu 12.04 LTS and CentOS 6 64 bits only.
@@ -54,4 +53,8 @@ Install package ```cmaster``` (with ```canopsis``` user):
     ubik update
     ubik list
 
-    unik install cmaster
+    ubik install cmaster
+
+### Start Canopsis
+
+    hypcontrol start
