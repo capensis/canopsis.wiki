@@ -1,6 +1,6 @@
 ## Requirements
 
-Debian 6, Ubuntu 12.04 LTS and CentOS 6 64 bits only.
+** Debian 6, Ubuntu 12.04 LTS and CentOS 6 64 bits only**.
 
 Debian Like:
 
