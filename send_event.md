@@ -2,7 +2,7 @@ With ```send_event``` command you can send event (via webservice) to Canopsis.
 
 ## Authentication key
 
-Firstly, you must get your ```Authentication key``` in web UI (Build -> Accounts -> right-click -> Authentication key)
+Firstly, you must get your ```Authentication key``` in web UI (```Build -> Accounts -> right-click -> Authentication key```)
 
 ## Get command
 
@@ -20,7 +20,8 @@ Now you can use command:
       "resource": "NOM_du_JOB",
       "state": 0,
       "output": "MESSAGE",
-      "display_name": "DISPLAY_NAME",
-      "timestamp": 1347981922
+      "display_name": "DISPLAY_NAME"
     }
     ' | send_event -s <CANOPSIS>:8082 -a <AUTH_KEY>
+
+Note: you can specify ```timestamp``` field for specify unix timestamp of event.
