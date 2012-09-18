@@ -27,3 +27,5 @@ Now you can use command:
     ' | send_event -s <CANOPSIS>:8082 -a <AUTH_KEY>
 
 **Note:** you can specify ```timestamp``` field for specify unix timestamp of event.
+
+For more informations about event format you can read: [Event specification](https://github.com/capensis/canopsis/wiki/Event-specification)
