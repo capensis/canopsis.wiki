@@ -9,7 +9,7 @@ Debian Like:
 
 Redhat / CentOS:
 
-    sudo yum install wget make redhat-lsb gcc gcc-c++ zlib-devel ncurses-devel git python-setuptools
+    sudo yum install xorg-x11-server-Xvfb wget make redhat-lsb gcc gcc-c++ zlib-devel ncurses-devel git python-setuptools
     
     ## Disable SELinux and Firewall
     sudo setenforce 0
