@@ -1,4 +1,4 @@
-## Hard Backup
+## Cold Backup
 
 <pre>
 $ hypcontrol stop
