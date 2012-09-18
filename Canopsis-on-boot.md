@@ -14,6 +14,12 @@ Check configuration
 
     chkconfig | grep canopsis
 
+## Debian and Ubuntu
+
+Add script to startup process
+
+    update-rc.d canopsis defaults
+
 ## Control daemons
 
 Now you can use init script for ```start```, ```stop```, ```restart``` and ```status```
