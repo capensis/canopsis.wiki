@@ -2,15 +2,15 @@
 
 **Debian 6, Ubuntu 12.04 LTS and CentOS 6 64 bits only.**
 
-Debian Like:
+### Debian Like:
 
     sudo apt-get update
     sudo apt-get install sudo uuid-runtime curl xvfb bzip2 libbz2-dev bc libevent-dev libxrender1 libfontconfig1 libltdl7 python-pip
 
-Redhat / CentOS:
+### Redhat / CentOS:
 
-    sudo yum install xorg-x11-server-Xvfb wget make redhat-lsb gcc gcc-c++ zlib-devel ncurses-devel git python-setuptools
-    
+Disable some services
+
     ## Disable SELinux and Firewall
     sudo setenforce 0
     sudo chkconfig iptables off
@@ -20,8 +20,14 @@ Redhat / CentOS:
     sudo service ip6tables stop
     sudo service qpidd stop
     
-    ## Install PIP
-    sudo easy_install pip
+
+Install some packages
+
+    sudo yum install xorg-x11-server-Xvfb wget make redhat-lsb gcc gcc-c++ zlib-devel ncurses-devel git python-setuptools
+
+Install xorg-x11-server-Xvfb
+
+    yum install xorg-x11-server-Xvfb
 
 If package ```xorg-x11-server-Xvfb 1.10.4-6``` not found, you can try:
 
