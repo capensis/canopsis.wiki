@@ -23,7 +23,7 @@ Disable some services
 
 Install some packages
 
-    sudo yum install xorg-x11-server-Xvfb wget make redhat-lsb gcc gcc-c++ zlib-devel ncurses-devel git python-setuptools
+    sudo yum install wget make redhat-lsb gcc gcc-c++ zlib-devel ncurses-devel git python-setuptools libevent
 
 Install xorg-x11-server-Xvfb
 
