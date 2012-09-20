@@ -23,6 +23,11 @@ Redhat / CentOS:
     ## Install PIP
     sudo easy_install pip
 
+If package ```xorg-x11-server-Xvfb 1.10.4-6``` not found, you can try:
+
+    wget http://vault.centos.org/6.2/os/x86_64/Packages/xorg-x11-server-Xvfb-1.10.4-6.el6.x86_64.rpm
+    yum localinstall xorg-x11-server-Xvfb-1.10.4-6.el6.x86_64.rpm
+
 ## Environment
 
     sudo pip install --upgrade git+http://github.com/Socketubs/Ubik.git
