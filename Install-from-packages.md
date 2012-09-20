@@ -37,11 +37,16 @@ If package ```xorg-x11-server-Xvfb 1.10.4-6``` not found, you can try:
 
 ## Installer
 
+### Login with Canopsis
+
+    sudo su - canopsis
+
+    # You can export your HTTP proxy configuration
+    export http_proxy="http://<USER>:<PASS>@<SERVER>:<PORT>"
+
 ### Stable (wait end of month)
 
 Download and install the installer (with ```canopsis``` user):
-
-    sudo su - canopsis
 	
     mkdir tmp && cd tmp
     wget http://repo.canopsis.org/stable/canopsis_installer.tgz
@@ -55,8 +60,6 @@ Download and install the installer (with ```canopsis``` user):
 
 Download and install the installer (with ```canopsis``` user):
 
-    sudo su - canopsis
-	
     mkdir tmp && cd tmp
     wget http://repo.canopsis.org/daily/canopsis_installer.tgz
     tar xfz canopsis_installer.tgz
