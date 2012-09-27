@@ -1,7 +1,10 @@
 install some prerequisites: (execute as root user)
+
    yum install -y redhat-lsb make gcc gcc-c++ zlib-devel libevent-devel libevent ncurses-devel libcurl-devel wget libtool openssl-devel bzip2-devel xorg-x11-server-Xvfb
 
+
 grab the sources: 
+
     cd /usr/local/src/
     git clone https://github.com/capensis/canopsis.git
     cd canopsis
@@ -9,21 +12,27 @@ grab the sources:
     git submodule update
 
 switch to development branch:
+
     git checkout develop
 
 build and install 
+
     cd /usr/local/src/canopsis/sources
     sudo ./build-install.sh
 
 verify installation: (execute as canopsis user)
+
     /opt/canopsis/opt/canotools/functional-test.py
 
 launch canopsis 
+
     hypcontrol start
 
 load canopsis webUI: (root:root)
+
     http://127.0.0.1:8082/  
 
 AMQP management UI: (guest:guest)
+
     http://127.0.0.1:55672/mgmt
 
