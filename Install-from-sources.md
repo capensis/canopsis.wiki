@@ -37,3 +37,8 @@ AMQP management UI: (guest:guest)
 
     http://127.0.0.1:55672/mgmt
 
+Uninstall canopsis:
+    pkill -9 -u canopsis	
+    userdel canopsis	
+    rm -Rf /opt/canopsis	
+    rm /etc/init.d/canopsis
