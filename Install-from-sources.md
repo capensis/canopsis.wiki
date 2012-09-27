@@ -1,6 +1,6 @@
 Install some prerequisites: (execute as root user)
 
-    yum install redhat-lsb make gcc gcc-c++ zlib-devel libevent-devel libevent ncurses-devel\
+    # yum install redhat-lsb make gcc gcc-c++ zlib-devel libevent-devel libevent ncurses-devel\
     libcurl-devel wget libtool openssl-devel bzip2-devel xorg-x11-server-Xvfb
 
 
