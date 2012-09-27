@@ -1,39 +1,65 @@
-Install some prerequisites: (execute as root user)
+## Requirements
 
-    yum install redhat-lsb make gcc gcc-c++ zlib-devel libevent-devel libevent ncurses-devel\
-    libcurl-devel wget libtool openssl-devel bzip2-devel xorg-x11-server-Xvfb
+### Debian Like:
 
+    apt-get update
+    apt-get install sudo git-core libcurl4-gnutls-dev libncurses5-dev
 
-Grab the sources: 
+### Redhat / CentOS:
 
-    cd /usr/local/src/
+Disable some services
+
+    ## Disable SELinux and Firewall
+    sudo setenforce 0
+    sudo chkconfig iptables off
+    sudo chkconfig ip6tables off
+    sudo chkconfig qpidd off
+    sudo service iptables stop
+    sudo service ip6tables stop
+    sudo service qpidd stop
+    
+Install some packages
+
+    sudo yum install wget make redhat-lsb gcc gcc-c++ zlib-devel ncurses-devel git
+
+Install xorg-x11-server-Xvfb
+
+    yum install xorg-x11-server-Xvfb
+
+If package ```xorg-x11-server-Xvfb 1.10.4-6``` not found, you can try:
+
+    wget http://vault.centos.org/6.2/os/x86_64/Packages/xorg-x11-server-Xvfb-1.10.4-6.el6.x86_64.rpm
+    yum localinstall xorg-x11-server-Xvfb-1.10.4-6.el6.x86_64.rpm
+
+## Download sources
+
+Clone git repository:
+
     git clone https://github.com/capensis/canopsis.git
     cd canopsis
     git submodule init
     git submodule update
 
-Switch to development branch:
+You can switch to development branch:
 
     git checkout develop
 
-Build and install 
+## Build and install
 
-    cd /usr/local/src/canopsis/sources
-    ./build-install.sh
+    cd sources
+    sudo ./build-install.sh
 
-Verify installation: (execute as canopsis user)
+If build failed, you can see logs in ```log/``` directory.
 
-    /opt/canopsis/opt/canotools/functional-test.py
+## Start Canopsis
 
-Launch canopsis 
+Log in ```canopsis``` and start it:
 
+    sudo su - canopsis
     hypcontrol start
 
-Load canopsis webUI: (root:root)
+## Check installation
 
-    http://127.0.0.1:8082/  
+You can verify installation: (in ```canopsis``` environment)
 
-AMQP management UI: (guest:guest)
-
-    http://127.0.0.1:55672/mgmt
-
+    python opt/canotools/functional-test.py
