@@ -1,5 +1,7 @@
 ## Requirements
 
+Install requirements with ```root``` user.
+
 ### Debian Like:
 
     apt-get update
@@ -10,17 +12,17 @@
 Disable some services
 
     ## Disable SELinux and Firewall
-    sudo setenforce 0
-    sudo chkconfig iptables off
-    sudo chkconfig ip6tables off
-    sudo chkconfig qpidd off
-    sudo service iptables stop
-    sudo service ip6tables stop
-    sudo service qpidd stop
+    setenforce 0
+    chkconfig iptables off
+    chkconfig ip6tables off
+    chkconfig qpidd off
+    service iptables stop
+    service ip6tables stop
+    service qpidd stop
     
 Install some packages
 
-    sudo yum install wget make redhat-lsb gcc gcc-c++ zlib-devel ncurses-devel git
+    yum install wget make redhat-lsb gcc gcc-c++ zlib-devel ncurses-devel git
 
 Install xorg-x11-server-Xvfb
 
