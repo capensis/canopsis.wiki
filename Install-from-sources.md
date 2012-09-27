@@ -7,7 +7,7 @@ Install requirements with ```root``` user.
     apt-get update
     apt-get install sudo git-core libcurl4-gnutls-dev libncurses5-dev
 
-### Redhat / CentOS:
+### Redhat Like:
 
 Disable some services
 
