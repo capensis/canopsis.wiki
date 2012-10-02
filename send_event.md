@@ -10,6 +10,8 @@ Secondly, get user's ```Authentication key``` in web UI (```Build -> Accounts ->
 
 Two way, use directly in canopsis environment or download on github project [send_event](https://raw.github.com/capensis/canopsis/freeze/sources/canotools/bin/send_event).
 
+(For [window](https://github.com/capensis/canopsis/tree/freeze/sources/extra/powershell))
+
 ## Examples
 
 Now you can use command:
