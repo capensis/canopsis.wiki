@@ -24,6 +24,7 @@ Disable some services
 Install some packages
 
     sudo yum install wget make redhat-lsb gcc gcc-c++ zlib-devel ncurses-devel git python-setuptools libevent
+    sudo easy_install pip
 
 Install xorg-x11-server-Xvfb
 
@@ -36,7 +37,6 @@ If package ```xorg-x11-server-Xvfb 1.10.4-6``` not found, you can try:
 
 ## Environment
 
-    sudo easy_install pip
     sudo pip install --upgrade git+http://github.com/Socketubs/Ubik.git
     sudo useradd -m -d /opt/canopsis -s /bin/bash canopsis    
 
