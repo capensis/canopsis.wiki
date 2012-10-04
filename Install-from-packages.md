@@ -12,6 +12,7 @@
 Disable some services
 
     ## Disable SELinux and Firewall
+    sed -i "s#enforcing#disabled#" /etc/selinux/config
     setenforce 0
     chkconfig iptables off
     chkconfig ip6tables off
