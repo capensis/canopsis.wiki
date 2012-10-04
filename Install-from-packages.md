@@ -12,19 +12,19 @@
 Disable some services
 
     ## Disable SELinux and Firewall
-    sudo setenforce 0
-    sudo chkconfig iptables off
-    sudo chkconfig ip6tables off
-    sudo chkconfig qpidd off
-    sudo service iptables stop
-    sudo service ip6tables stop
-    sudo service qpidd stop
+    setenforce 0
+    chkconfig iptables off
+    chkconfig ip6tables off
+    chkconfig qpidd off
+    service iptables stop
+    service ip6tables stop
+    service qpidd stop
     
 
 Install some packages
 
-    sudo yum install wget make redhat-lsb gcc gcc-c++ zlib-devel ncurses-devel git python-setuptools libevent
-    sudo easy_install pip
+    yum install wget make redhat-lsb gcc gcc-c++ zlib-devel ncurses-devel git python-setuptools libevent
+    easy_install pip
 
 Install xorg-x11-server-Xvfb
 
