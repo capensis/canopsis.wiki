@@ -50,6 +50,7 @@ If package ```xorg-x11-server-Xvfb 1.10.4-6``` not found, you can try:
 
     # You can export your HTTP proxy configuration
     export http_proxy="http://<USER>:<PASS>@<SERVER>:<PORT>"
+    export https_proxy=$http_proxy
 
 ### Stable (wait end of month)
 
