@@ -2,7 +2,7 @@
 
 ## How to find BDD Size ?
 
-Open shell with ```Canopsis User``` and type:
+Open shell with ```Canopsis``` user and type:
 
     cps_mongostat
 
