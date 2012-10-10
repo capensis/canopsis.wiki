@@ -4,8 +4,8 @@
 
 ### Debian Like:
 
-    sudo apt-get update
-    sudo apt-get install sudo uuid-runtime curl xvfb bzip2 libbz2-dev bc libevent-dev libxrender1 libfontconfig1 libltdl7 python-pip git-core
+    apt-get update
+    apt-get install sudo uuid-runtime curl xvfb bzip2 libbz2-dev bc libevent-dev libxrender1 libfontconfig1 libltdl7 python-pip git-core
 
 ### Redhat / CentOS:
 
