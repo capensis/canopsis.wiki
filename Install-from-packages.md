@@ -52,7 +52,7 @@ If package ```xorg-x11-server-Xvfb 1.10.4-6``` not found, you can try:
     export http_proxy="http://<USER>:<PASS>@<SERVER>:<PORT>"
     export https_proxy=$http_proxy
 
-### Stable (wait end of month)
+### Stable
 
 Download and install the installer (with ```canopsis``` user):
 	
