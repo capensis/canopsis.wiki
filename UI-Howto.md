@@ -2,6 +2,6 @@
 
 ```cps_state```: Is status of component/ressource (states are multiplexed)
 
-```cps_statechange``` (counter): ...
+```cps_statechange```: (counter): ...
 
 ***
