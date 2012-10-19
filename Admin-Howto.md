@@ -21,3 +21,12 @@ you can also type:
     du -hcs var/lib/mongodb/*
 
 ***
+
+## How to force ```perfdata``` rotation ?
+
+    $ python
+    import pyperfstore2
+    manager = pyperfstore2.manager()
+    manager.rotateAll()
+
+***
