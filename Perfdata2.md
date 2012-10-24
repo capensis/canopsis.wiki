@@ -19,7 +19,7 @@
   "lv":  Last value
   "fts": First timestamp
   "lts": Last timestamp
-  "c":   Array of binaries series
+  "c":   Array of _id of compressed series
   "d":   Array of current values
   "r":   Retention time
   "tw":  Warning threshold
