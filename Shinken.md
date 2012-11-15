@@ -30,6 +30,10 @@ define module{
 
 The broker module allow dynamic connection loss and reconnect with canopsis amqp message bus without loss of events. You should consider to set ```maxqueuelength``` (the maximum number of events that should be kept in case of connection loss).
 
+Run:
+
+`easy_install kombu`
+
 When you want to plug Shinken on Canopsis there is a Mongodb port conflict.
 So you have to change a little your Shinken configuration and the mongodb.conf
 
