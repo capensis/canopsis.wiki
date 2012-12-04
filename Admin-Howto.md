@@ -37,7 +37,9 @@ you could access to RabbitMQ UI with this url :
 
 http://IP_CANOPSIS_SERVER:55672
 
-login : guest
-mdp : guest
+* login : guest
+* mdp : guest
 
 With that, you could see messages in AMQP queues.
+
+***
