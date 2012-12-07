@@ -11,7 +11,7 @@ under construction
 ## II Installation
 ### 2.1 - How to install Canopsis ?
 1. Installation from packages [[EN](https://github.com/capensis/canopsis/wiki/Install-from-packages) | [FR](https://github.com/capensis/canopsis/wiki/FR-Install-from-packages)]
-2. Installation from packages [[EN](https://github.com/capensis/canopsis/wiki/Install-from-sources) | [FR](https://github.com/capensis/canopsis/wiki/FR-Install-from-sources)]
+2. Installation from sources [[EN](https://github.com/capensis/canopsis/wiki/Install-from-sources) | [FR](https://github.com/capensis/canopsis/wiki/FR-Install-from-sources)]
 
 ### 2.2 - How to install Canopsis Connector ?
 ## III Web Interface
