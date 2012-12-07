@@ -7,7 +7,10 @@ under construction
 # Documentation
 
 ## I Canopsis
-dgdhh
+
 ## II Installation
-fhhdh
+### 1 How to install Canopsis ?
+Installation from packages [[EN](https://github.com/capensis/canopsis/wiki/Install-from-packages)|[FR](https://github.com/capensis/canopsis/wiki/FR-Install-from-packages)
+
+### 2 How to install Canopsis Connector ?
 ## III Web Interface
