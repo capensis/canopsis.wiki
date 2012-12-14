@@ -35,7 +35,7 @@ you can also type:
 
 you could access to RabbitMQ UI with this url :
 
-http://IP_CANOPSIS_SERVER:55672
+[http://IP_CANOPSIS_SERVER:55672](http://IP_CANOPSIS_SERVER:55672)
 
 * login : guest
 * mdp : guest
