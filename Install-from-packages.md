@@ -54,7 +54,7 @@ If package ```xorg-x11-server-Xvfb 1.10.4-6``` not found, you can try:
 
 ### Stable
 
-Download and install the installer (with ```canopsis``` user):
+Download and install the installer (as ```canopsis``` user):
 	
     mkdir tmp && cd tmp
     wget http://repo.canopsis.org/stable/canopsis_installer.tgz
@@ -66,7 +66,7 @@ Download and install the installer (with ```canopsis``` user):
 
 ### Daily
 
-Download and install the installer (with ```canopsis``` user):
+Download and install the installer (as ```canopsis``` user):
 
     mkdir tmp && cd tmp
     wget http://repo.canopsis.org/daily/canopsis_installer.tgz
@@ -78,7 +78,7 @@ Download and install the installer (with ```canopsis``` user):
     
 ## Install Main packages
 
-Install package ```cmaster``` (with ```canopsis``` user):
+Install package ```cmaster``` (as ```canopsis``` user):
 
     sudo su - canopsis
 
