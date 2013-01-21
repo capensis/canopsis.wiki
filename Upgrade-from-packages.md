@@ -1,6 +1,6 @@
 ## Introduction
 
-Before upgrade, it's recommended to backup your Canopsis with this: [Howto Backup](/capensis/canopsis/wiki/Backup)
+Before upgrade, it's recommended to make a snapshot or backup your Canopsis with this: [Howto Backup](/capensis/canopsis/wiki/Backup)
 
 ## Upgrade Ubik
 
