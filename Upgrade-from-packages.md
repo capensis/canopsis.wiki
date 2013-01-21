@@ -7,6 +7,7 @@ Before upgrade, it's recommended to backup your Canopsis with this: [Howto Backu
 With `root` on your system:
 ```
 pip -v install --upgrade git+http://github.com/socketubs/ubik.git@0.1
+
 rm /opt/canopsis/bin/ubik
 ln -s $(which ubik) /opt/canopsis/bin/ubik
 ```
