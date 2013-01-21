@@ -14,4 +14,16 @@ ln -s $(which ubik) /opt/canopsis/bin/ubik
 
 ## Upgrade Python and Python-libs
 
+Please login on Canopsis environment `su - canopsis`
+```
+ubik update
+ubik upgrade python python-libs
+```
+
 ## Upgrade Canopsis
+
+Please login on Canopsis environment `su - canopsis`
+```
+ubik update
+ubik upgrade
+```
