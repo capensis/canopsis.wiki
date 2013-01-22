@@ -91,7 +91,7 @@ or
     'snmp_oid':
     'address':          
 
-## Shinke
+## Shinken
 
     'connector':  'shinken'
     'event_type': 'check', 'ack', 'notification', 'downtime'
