@@ -36,7 +36,7 @@ Ex:
   stopTs: <TIMESTAMP>
 }
 ```
-`True` if `timestamp` >= `startTs` and `timestamp` <= `stopTs`
+`True` if `timestamp` >= `startTs` and `timestamp` < `stopTs`
 
 ## event_conditions
 
