@@ -36,8 +36,23 @@ Ex:
   stopTs: <TIMESTAMP>
 }
 ```
-`True` if `timestamp` >= `startTs` and `timestamp` < `stopTs`
+`True` if `timestamp` >= `startTs` and `timestamp` < `stopTs` else `False`
 
 ## event_conditions
 
-## metro_condition
+## metro_conditions
+
+### Type: value
+Ex:
+```
+{
+  type: "value",
+  metric: <METRIC_NAME>
+  op: <OPERATOR>,
+  value: <VALUE>,
+  state: <STATE>,
+  else_state: <STATE>
+}
+```
+
+`state` if `metric.value` `op` `value` else `else_state`
