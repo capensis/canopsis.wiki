@@ -1,3 +1,5 @@
+**DRAFT**
+
 ## General points
 
 * In the following document when there is an ':' in url it means that this value is a variable that you must provide .
