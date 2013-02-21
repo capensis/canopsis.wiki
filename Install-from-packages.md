@@ -60,7 +60,10 @@ Download and install the installer (as ```canopsis``` user):
     wget http://repo.canopsis.org/stable/canopsis_installer.tgz
     tar xfz canopsis_installer.tgz
     cd canopsis_installer
-    
+
+If you have a Proxy you must edit `ubik.conf` before installation.
+After installation `ubik.conf` is copy to `~/etc/ubik.conf`.
+
     ./install.sh
     exit
 
