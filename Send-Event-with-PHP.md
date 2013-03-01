@@ -29,6 +29,7 @@ $ch->exchange_declare($exchange, 'topic', false, true, false);
 
 // Create Canopsis event, see: https://github.com/capensis/canopsis/wiki/Event-specification
 $msg_body = array(
+	"timestamp"		=> time(),
 	"connector"		=> "cli",
 	"connector_name"	=> "MyWebAPP",
 	"event_type"		=> "log",
