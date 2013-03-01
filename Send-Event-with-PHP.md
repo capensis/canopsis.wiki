@@ -37,6 +37,7 @@ $msg_body = array(
 	"component"		=> "NOM_de_la_machine",
 	"resource"		=> "NOM_du_JOB",
 	"state"			=> 0,
+	"state_type"		=> 1,
 	"output"		=> "MESSAGE",
 	"display_name"		=>"DISPLAY_NAME"
 );
