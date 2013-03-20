@@ -1,4 +1,4 @@
-![Logo](http://demo-devel.canopsis.org/en/static/canopsis/themes/canopsis/resources/images/logo_canopsis.png)
+![Screenshot](https://raw.github.com/capensis/canopsis/develop/screenshots/01.png)
 
 ## What this ?
 
@@ -37,6 +37,3 @@ Wiki pages: https://github.com/capensis/canopsis/wiki/_pages
 
 More info at: http://www.canopsis.org
 
-## Screenshot
-
-![Screenshot](https://raw.github.com/capensis/canopsis/develop/screenshots/01.png)
