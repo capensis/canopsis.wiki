@@ -33,7 +33,6 @@ Or your `Shinken`:
 You can see the documentation wiki at https://github.com/capensis/canopsis-doc/wiki
 
 ## Links:
-Wiki pages: https://github.com/capensis/canopsis/wiki/_pages
-
-More info at: http://www.canopsis.org
+* Wiki: https://github.com/capensis/canopsis/wiki/_pages
+* Community: http://www.canopsis.org
 
