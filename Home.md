@@ -7,6 +7,9 @@
 1. Installation from packages [[EN](https://github.com/capensis/canopsis/wiki/Install-from-packages) | [FR](https://github.com/capensis/canopsis/wiki/FR-Install-from-packages)]
 2. Installation from sources [[EN](https://github.com/capensis/canopsis/wiki/Install-from-sources) | [FR](https://github.com/capensis/canopsis/wiki/FR-Install-from-sources)]
 3. [Reverse proxy with Apache2](https://github.com/capensis/canopsis/wiki/Reverse-proxy-with-Apache2)
+4. [Canopsis on boot](https://github.com/capensis/canopsis/wiki/Canopsis-on-boot)
+5. [Miscellaneous ](https://github.com/capensis/canopsis/wiki/Admin-Howto)
+
 
 ### 2.2 - How to upgrade canopsis
 
@@ -16,6 +19,7 @@
 1. [Uninstall canopsis](https://github.com/capensis/canopsis/wiki/uninstall-canopsis)
 
 ### 2.2 - How to install Canopsis Connector ?
+1. [Shinken](https://github.com/capensis/canopsis/wiki/Shinken)
 
 ## 3. Web Interface
 1. [API web (draft)](https://github.com/capensis/canopsis/wiki/API-Web)
