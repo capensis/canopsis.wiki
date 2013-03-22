@@ -33,6 +33,17 @@ Ext.define('widgets.thirdparty.sample.sample' , {
 });
 ```
 
+### contructor
+
+```
+initComponent: function() {
+    this.callParent(arguments);
+},
+```
+InitComponent is the widget constructor, if you need to execute something before the widget start its building.
+
+**warning**: Extjs function are not available before the "callParent" function.
+
 ### Main container
 
 You can find the main html container in the variable this.wcontainer. After this container is render the method afterContainerRender is call. Exemple with jquery plugin:
