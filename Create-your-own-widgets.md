@@ -33,7 +33,7 @@ Ext.define('widgets.thirdparty.sample.sample' , {
 });
 ```
 
-### contructor
+### Contructor
 
 ```
 initComponent: function() {
@@ -53,6 +53,15 @@ afterContainerRender: function() {
     $('#'+this.wcontainerId).myAwesomePluginJquery({})
 }
 ```
+
+### Refresh function
+
+```
+doRefresh: function(data) {
+}
+```
+
+This function is called at every refresh, you can update your widget and/or plugin in this function.
 
 ##Widget.json
 
