@@ -1,0 +1,79 @@
+## Introduction
+
+Make a widget for canopsis is quite sample. First of all you can find a sample in `/opt/canopsis/var/www/webcore-libs/samples/widget/sample/` to help you.
+
+## Files
+
+```
+└── sample  
+    ├── libs/
+    ├── sample.css  
+    ├── sample.js  
+    └── widget.json
+```
+
+libs: Here you put all your externals libs (jquery plugin or whatever else)
+
+.css: It's your plugin css, must have the same name as your widget
+
+.js: The main source code (explanation further)
+
+## Javascript
+
+### Skeleton
+
+A widget inherit of 'cwidget' class that provide auto refresh function and generic base request function.
+
+The skeleton of a widget is the following one:
+
+```
+Ext.define('widgets.thirdparty.sample.sample' , {
+    extend: 'canopsis.lib.view.cwidget',
+    alias: 'widget.sample',
+});
+```
+
+### Main container
+
+You can find the main html container in the variable this.wcontainer. After this container is render the method afterContainerRender is call. Exemple with jquery plugin:
+
+```
+afterContainerRender: function() {
+    $('#'+this.wcontainerId).myAwesomePluginJquery({})
+}
+```
+
+##Widget.json
+
+This file describe your widget:
+```
+[{
+	"name":  "Sample",
+	"version": 1,
+	"author": "<AUTHOR>",
+	"website": "<WEBSITE>",
+	"xtype": "sample",
+	"thirdparty": true,
+	"description": "Sample Widget",
+	"refreshInterval": 300,
+	"border" : false,
+	"options": [
+		{	
+			"title": "HTML",
+			"layout": "anchor",
+			"items" : [
+				{
+					"xtype": "htmleditor",
+					"anchor": "100%",
+					"name": "text",
+					"height" : 350,
+					"value": ""
+				}
+			]
+		}
+	]
+}]
+```
+The very important part here is to build your options in the "options" attribut. Those items will be render in the wizard when you create a widget. For this one you must know how to create form extjs object (http://docs.sencha.com/ext-js/4-2/#!/api/Ext.form.field.Text). When the user save his widget, all form typed will be available by their name in your widget javascript file. with the widget.json exemple right above, the text typed in "htmleditor" will be avaible bye a simple `this.name`. Be sure that your variable name doesn't collide with other variable (use prefix for var names ?)
+
+**important**: your widget.json file must be a pure json file, every comma count! you can validate your file with http://json.parser.online.fr/ .
