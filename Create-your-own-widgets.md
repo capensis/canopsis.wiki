@@ -12,17 +12,17 @@ Make a widget for canopsis is quite sample. First of all you can find a sample i
     └── widget.json
 ```
 
-libs: Here you put all your externals libs (jquery plugin or whatever else)
+`libs`: Here you put all your externals libs (jquery plugin or whatever else)
 
-.css: It's your plugin css, must have the same name as your widget
+`.css`: It's your plugin css, must have the same name as your widget
 
-.js: The main source code (explanation further)
+`.js`: The main source code (explanation further)
 
 ## Javascript
 
 ### Skeleton
 
-A widget inherit of 'cwidget' class that provide auto refresh function and generic base request function.
+A widget inherit of `cwidget` class that provide auto refresh function and generic base request function.
 
 The skeleton of a widget is the following one:
 
@@ -42,11 +42,11 @@ initComponent: function() {
 ```
 InitComponent is the widget constructor, if you need to execute something before the widget start its building.
 
-**warning**: Extjs function are not available before the "callParent" function.
+**warning**: Extjs function are not available before the `callParent` function.
 
 ### Main container
 
-You can find the main html container in the variable this.wcontainer. After this container is render the method afterContainerRender is call. Exemple with jquery plugin:
+You can find the main html container in the variable `this.wcontainer`. After this container is render the method `afterContainerRender` is call. Exemple with jquery plugin:
 
 ```
 afterContainerRender: function() {
