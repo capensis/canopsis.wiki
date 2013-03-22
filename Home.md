@@ -33,8 +33,8 @@
 ## 4. Develop for canopsis
 ###4.1 Specifications
 1. [Event specification](https://github.com/capensis/canopsis/wiki/Event-specification)
-2. [Trigger specification](https://github.com/capensis/canopsis/wiki/Trigger-specification)
-3. [MongoDb perfstore collection specification](https://github.com/capensis/canopsis/wiki/Perfdata2)
+2. [MongoDb perfstore collection specification](https://github.com/capensis/canopsis/wiki/Perfdata2)
+3. [Trigger specification (draft)](https://github.com/capensis/canopsis/wiki/Trigger-specification)
 
 ###4.2 Widgets
 1. [Create your own widgets](https://github.com/capensis/canopsis/wiki/Create-your-own-widgets)
