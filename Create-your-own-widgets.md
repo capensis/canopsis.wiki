@@ -94,6 +94,37 @@ This file describe your widget:
 	]
 }]
 ```
-The very important part here is to build your options in the "options" attribut. Those items will be render in the wizard when you create a widget. For this one you must know how to create form extjs object (http://docs.sencha.com/ext-js/4-2/#!/api/Ext.form.field.Text). When the user save his widget, all form typed will be available by their name in your widget javascript file. with the widget.json exemple right above, the text typed in "htmleditor" will be avaible bye a simple `this.name`. Be sure that your variable name doesn't collide with other variable (use prefix for var names ?)
+The very important part here is to build your options in the "options" attribut. Those items will be render in the wizard when you create a widget. For this one you must know how to create form [Extjs object](http://docs.sencha.com/ext-js/4-2/#!/api/Ext.form.field.Text). When the user save his widget, all form typed will be available by their name in your widget javascript file. with the widget.json exemple right above, the text typed in "htmleditor" will be avaible bye a simple `this.name`. Be sure that your variable name doesn't collide with other variable (use prefix for var names ?)
 
-**important**: your widget.json file must be a pure json file, every comma count! you can validate your file with http://json.parser.online.fr/ .
+**important**: your widget.json file must be a pure json file, every comma count! you can validate your file with [a json parser](http://json.parser.online.fr/) .
+
+#Complete exemple
+```
+Ext.define('widgets.thirdparty.sample.sample' , {
+	extend: 'canopsis.lib.view.cwidget',
+
+	alias: 'widget.sample',
+
+	logAuthor: '[sampleWidget]',
+
+	text: undefined,
+
+	refresh_number: 0,
+
+	initComponent: function() {
+		log.debug("initComponent", this.logAuthor)
+		this.callParent(arguments);
+	},
+
+        afterContainerRender: function() {
+                log.debug('Container just rendered')
+        }
+
+	doRefresh: function(data) {
+		log.debug("doRefresh", this.logAuthor)
+		this.setHtml("refresh_number: " + this.refresh_number +", Html: <br>" + this.text);
+
+		this.refresh_number += 1;
+	}
+});
+```
