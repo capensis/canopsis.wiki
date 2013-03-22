@@ -19,7 +19,8 @@
 1. [Uninstall canopsis](https://github.com/capensis/canopsis/wiki/uninstall-canopsis)
 
 ### 2.2 - How to install Canopsis Connector ?
-1. [Shinken](https://github.com/capensis/canopsis/wiki/Shinken)
+1. [Nagios/Icinga](https://github.com/capensis/canopsis-nagios)
+2. [Shinken](https://github.com/capensis/canopsis/wiki/Shinken)
 
 ## 3. Web Interface
 1. [API web (draft)](https://github.com/capensis/canopsis/wiki/API-Web)
