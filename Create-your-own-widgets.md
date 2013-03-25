@@ -2,7 +2,7 @@
 
 Make a widget for canopsis is quite sample. First of all you can find a sample in `/opt/canopsis/var/www/webcore-libs/samples/widget/sample/` to help you.
 
-This require some basic javascript and object oriented programming (OOP) knowledge. 
+This require some basic Javascript and Object Oriented Programming (OOP) knowledge.
 
 ## Files
 
