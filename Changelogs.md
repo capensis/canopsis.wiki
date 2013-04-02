@@ -9,4 +9,5 @@
 * Add time navigation on widgets `Line graph`
 * Add second Y-Axis on widgets `Line graph` when unit of metrics are different
 * New wiki index page: [Index](https://github.com/capensis/canopsis/wiki)
+* Now, we use [Transifex](https://www.transifex.com/) for collaborative translations, you can contribute [here](https://www.transifex.com/projects/p/canopsis/)
 * Many bugfixes
