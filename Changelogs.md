@@ -1,6 +1,6 @@
 ## Version `032013`
 * All JavaScript cores are minimized for better load time
-* Re-found reporting process and time format in webservice exhanges
+* Re-found reporting process and time format in webservice exchanges
 * New engine `Consolidation`: Aggregate vertically (mean, sum ...) many metrics
 * New engine `Topology` (beta): Add dependencies for state calculation
 * New main bar disposition
