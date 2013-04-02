@@ -8,4 +8,5 @@
 * Create your own widget ([wiki](https://github.com/capensis/canopsis/wiki/Create-your-own-widgets))
 * Add time navigation on widgets `Line graph`
 * Add second Y-Axis on widgets `Line graph` when unit of metrics are different
+* New wiki index page: [Index](https://github.com/capensis/canopsis/wiki)
 * Many bugfixes
