@@ -50,7 +50,7 @@ InitComponent is the widget constructor, if you need to execute something before
 
 ### Main container
 
-You can find the main html container in the variable `this.wcontainer`. After this container is render the method `afterContainerRender` is call. Exemple with jquery plugin:
+You can find the main html container in the variable `this.wcontainer`. After this container is rendered the method `afterContainerRender` is call. Exemple with jquery plugin:
 
 ```
 afterContainerRender: function() {
