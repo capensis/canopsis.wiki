@@ -98,7 +98,7 @@ This file describe your widget:
 	]
 }]
 ```
-The very important part here is to build your options in the "options" attribut. Those items will be render in the wizard when you create a widget. For this one you must know how to create form [Extjs object](http://docs.sencha.com/ext-js/4-2/#!/api/Ext.form.field.Text). When the user save his widget, all form typed will be available by their name in your widget javascript file. with the widget.json exemple right above, the text typed in "htmleditor" will be avaible bye a simple `this.name`. Be sure that your variable name doesn't collide with other variable (use prefix for var names ?)
+The very important part here is to build your options in the "options" attribut. Those items will be render in the wizard when you create a widget. For this one you must know how to create form [Extjs object](http://docs.sencha.com/ext-js/4-2/#!/api/Ext.form.field.Text). When the user save his widget, all form typed will be available by their name in your widget javascript file. with the widget.json exemple right above, the text typed in "htmleditor" will be avaible by a simple `this.name`. Be sure that your variable name doesn't collide with other variables (use prefix for var names ?)
 
 **important**: your widget.json file must be a pure json file, every comma count! you can validate your file with [a json parser](http://json.parser.online.fr/) .
 
