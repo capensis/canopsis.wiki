@@ -89,7 +89,7 @@ This file describe your widget:
 				{
 					"xtype": "htmleditor",
 					"anchor": "100%",
-					"name": "text",
+					"name": "innerText",
 					"height" : 350,
 					"value": ""
 				}
@@ -111,7 +111,7 @@ Ext.define('widgets.thirdparty.sample.sample' , {
 
 	logAuthor: '[sampleWidget]',
 
-	text: undefined,
+	innerText: undefined,
 
 	refresh_number: 0,
 
@@ -126,7 +126,7 @@ Ext.define('widgets.thirdparty.sample.sample' , {
 
 	doRefresh: function(data) {
 		log.debug("doRefresh", this.logAuthor)
-		this.setHtml("refresh_number: " + this.refresh_number +", Html: <br>" + this.text);
+		this.setHtml("refresh_number: " + this.refresh_number +", Html: <br>" + this.innerText);
 
 		this.refresh_number += 1;
 	}
