@@ -1,13 +1,15 @@
 ## Version `032013`
-* All JavaScript cores are minimized for better load time
-* Re-found reporting process and time format in webservice exchanges
+* All JavaScript core is minimized for better load time
+* Rebuild reporting process and time format in webservice exchanges
 * New engine `Consolidation`: Aggregate vertically (mean, sum ...) many metrics
-* New engine `Topology` (beta): Add dependencies for state calculation
+* New engine `Topology` (beta): Add dependencies for state computing
 * New main bar disposition
 * Deal with webservices with your `auth_key`
 * Create your own widget ([wiki](https://github.com/capensis/canopsis/wiki/Create-your-own-widgets))
 * Add time navigation on widgets `Line graph`
 * Add second Y-Axis on widgets `Line graph` when unit of metrics are different
+* Add flags on line graph to symbolize events
 * New wiki index page: [Index](https://github.com/capensis/canopsis/wiki)
 * Now, we use [Transifex](https://www.transifex.com/) for collaborative translations, you can contribute [here](https://www.transifex.com/projects/p/canopsis/)
+* Add debuging tools for javascript ui (capserjs)
 * Many bugfixes
