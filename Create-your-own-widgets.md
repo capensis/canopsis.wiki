@@ -122,7 +122,7 @@ Ext.define('widgets.thirdparty.sample.sample' , {
 
         afterContainerRender: function() {
                 log.debug('Container just rendered')
-        }
+        },
 
 	doRefresh: function(data) {
 		log.debug("doRefresh", this.logAuthor)
