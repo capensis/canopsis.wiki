@@ -4,6 +4,8 @@ Make a widget for canopsis is quite sample. First of all you can find a sample i
 
 This require some basic Javascript and Object Oriented Programming (OOP) knowledge.
 
+Third party widgets goes in `/opt/canopsis/var/www/widgets/myWidgetFolder`
+
 ## Files
 
 ```
