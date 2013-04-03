@@ -20,7 +20,7 @@ Third party widgets goes in `/opt/canopsis/var/www/widgets/myWidgetFolder`
 
 `.css`: It's your css plugin, must have the same name as your widget
 
-`.js`: The main source code (explanation further)
+`.js`: The main source code (further explanation below)
 
 ## Javascript
 
