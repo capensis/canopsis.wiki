@@ -4,8 +4,8 @@
 
 ## 2. Installation/Upgrade
 ### 2.1 - How to install Canopsis 
-1. Installation from packages [[EN](https://github.com/capensis/canopsis/wiki/Install-from-packages) | [FR](https://github.com/capensis/canopsis/wiki/FR-Install-from-packages)]
-2. Installation from sources [[EN](https://github.com/capensis/canopsis/wiki/Install-from-sources) | [FR](https://github.com/capensis/canopsis/wiki/FR-Install-from-sources)]
+1. [Installation from packages](https://github.com/capensis/canopsis/wiki/Install-from-packages) 
+2. [Installation from sources](https://github.com/capensis/canopsis/wiki/Install-from-sources)
 3. [Reverse proxy with Apache2](https://github.com/capensis/canopsis/wiki/Reverse-proxy-with-Apache2)
 4. [Canopsis on boot](https://github.com/capensis/canopsis/wiki/Canopsis-on-boot)
 5. [Miscellaneous ](https://github.com/capensis/canopsis/wiki/Admin-Howto)
