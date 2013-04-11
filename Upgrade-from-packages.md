@@ -11,31 +11,27 @@ pip install --upgrade git+http://github.com/socketubs/ubik.git@0.1
 rm /opt/canopsis/bin/ubik
 ln -s $(which ubik) /opt/canopsis/bin/ubik
 ```
-
-## Stop Canopsis
+## Upgrade Canopsis
 Please login on Canopsis environment `su - canopsis`
+
+### Stop Canopsis
 ```
 hypcontrol stop
 ```
 
-## Upgrade Python and Python-libs
-
-Please login on Canopsis environment `su - canopsis`
+### Upgrade Python and Python-libs
 ```
 ubik update
 ubik upgrade python python-libs
 ```
 
-## Upgrade Canopsis
-
-Please login on Canopsis environment `su - canopsis`
+### Upgrade Canopsis
 ```
 ubik update
 ubik upgrade
 ```
 
-## Start Canopsis
-Please login on Canopsis environment `su - canopsis`
+### Start Canopsis
 ```
 hypcontrol start
 ```
