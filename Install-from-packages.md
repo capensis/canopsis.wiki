@@ -96,3 +96,7 @@ Install package ```cmaster``` (as ```canopsis``` user):
 ## Start Canopsis
 
     hypcontrol start
+
+Now you can login on WebUI: `http://Your_IP:8082` (Login: `root`, Password: `root`)
+
+Enjoy ;)
