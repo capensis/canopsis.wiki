@@ -31,7 +31,7 @@ Install xorg-x11-server-Xvfb
 
     yum install xorg-x11-server-Xvfb
 
-If package ```xorg-x11-server-Xvfb 1.10.4-6``` not found, you can try:
+If package ```xorg-x11-server-Xvfb 1.10.4-6``` is not found, you may try:
 
     wget http://vault.centos.org/6.2/os/x86_64/Packages/xorg-x11-server-Xvfb-1.10.4-6.el6.x86_64.rpm
     yum localinstall xorg-x11-server-Xvfb-1.10.4-6.el6.x86_64.rpm
@@ -61,8 +61,8 @@ Download and install the installer (as ```canopsis``` user):
     tar xfz canopsis_installer.tgz
     cd canopsis_installer
 
-If you have a Proxy you must edit `ubik.conf` before installation.
-After installation `ubik.conf` is copy to `~/etc/ubik.conf`.
+If you have a Proxy, you must edit `ubik.conf` before installation.
+After installation `ubik.conf` is copied into `~/etc/ubik.conf`.
 
     ./install.sh
     exit
@@ -76,8 +76,8 @@ Download and install the installer (as ```canopsis``` user):
     tar xfz canopsis_installer.tgz
     cd canopsis_installer
 
-If you have a Proxy you must edit `ubik.conf` before installation.
-After installation `ubik.conf` is copy to `~/etc/ubik.conf`.
+If you have a Proxy, you must edit `ubik.conf` before installation.
+After installation `ubik.conf` is copied into `~/etc/ubik.conf`.
 
     ./install.sh daily
     exit
