@@ -12,6 +12,12 @@ rm /opt/canopsis/bin/ubik
 ln -s $(which ubik) /opt/canopsis/bin/ubik
 ```
 
+## Stop Canopsis
+Please login on Canopsis environment `su - canopsis`
+```
+hypcontrol stop
+```
+
 ## Upgrade Python and Python-libs
 
 Please login on Canopsis environment `su - canopsis`
@@ -26,4 +32,10 @@ Please login on Canopsis environment `su - canopsis`
 ```
 ubik update
 ubik upgrade
+```
+
+## Start Canopsis
+Please login on Canopsis environment `su - canopsis`
+```
+hypcontrol start
 ```
