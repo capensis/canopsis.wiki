@@ -26,7 +26,7 @@
 1. [Backup canopsis](https://github.com/capensis/canopsis/wiki/Backup)
 
 ### 2.4 - Changelogs
-1. [Changelogs](Changelogs)
+1. [Changelogs](wiki/Changelogs)
 
 ## 3. Web Interface
 1. [API web (draft)](https://github.com/capensis/canopsis/wiki/API-Web)
