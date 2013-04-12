@@ -1,4 +1,4 @@
-## Version `032013`
+## Version `201303`
 * All JavaScript core is minimized for better load time
 * Rebuild reporting process and time format in webservice exchanges
 * New engine `Consolidation`: Aggregate vertically (mean, sum ...) many metrics
