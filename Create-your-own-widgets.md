@@ -111,6 +111,7 @@ Ext.define('widgets.thirdparty.sample.sample' , {
 
 	logAuthor: '[sampleWidget]',
 
+	// Setted by Wizard :)
 	innerText: undefined,
 
 	refresh_number: 0,
