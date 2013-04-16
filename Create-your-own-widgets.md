@@ -61,7 +61,7 @@ afterContainerRender: function() {
 ### Refresh function
 
 ```
-doRefresh: function(data) {
+doRefresh: function(from, to) {
 }
 ```
 
@@ -124,7 +124,7 @@ Ext.define('widgets.thirdparty.sample.sample' , {
                 log.debug('Container just rendered')
         },
 
-	doRefresh: function(data) {
+	doRefresh: function(from, to) {
 		log.debug("doRefresh", this.logAuthor)
 		this.setHtml("refresh_number: " + this.refresh_number +", Html: <br>" + this.innerText);
 
