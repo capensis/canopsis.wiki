@@ -13,4 +13,4 @@
 * Now, we use [Transifex](https://www.transifex.com/) for collaborative translations, you can contribute [here](https://www.transifex.com/projects/p/canopsis/)
 * Add debuging tools for javascript ui (capserjs)
 * Many bugfixes
-* Updated packages: `webcore`, `pyperfstore2`, `wkhtmltopdf-libs`, `canolibs`, `amqp2engines`, `canotools`, `celery-libs`, `webcore-libs`, `python-libs`
+* Updated packages: `webcore`, `pyperfstore2`, `wkhtmltopdf-libs`, `canolibs`, `amqp2engines`, `canotools`, `celery-libs`, `webcore-libs`, `python-libs`, `mongodb-conf`
