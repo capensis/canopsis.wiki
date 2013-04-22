@@ -2,7 +2,7 @@ With ```send_event``` command you can send event (via webservice) to Canopsis.
 
 ## Authentication key
 
-Firstly, you must add one user in ```CPS_event_admin``` goup.
+Firstly, you must add one user in ```CPS_event_admin``` group.
 
 Secondly, get user's ```Authentication key``` in web UI (```Build -> Accounts -> right-click -> Authentication key```)
 
