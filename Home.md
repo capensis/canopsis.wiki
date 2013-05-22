@@ -34,7 +34,8 @@
 ## 4. Utils
 1. [Send event script](wiki/send_event)
 2. [Send event with PHP](wiki/Send-Event-with-PHP)
-3. [Run report (from cli)](wiki/run_report)
+3. [Send event with PHP](wiki/Send-Event-with-Python)
+4. [Run report (from cli)](wiki/run_report)
 
 ## 4. Develop for canopsis
 ###4.1 Specifications
