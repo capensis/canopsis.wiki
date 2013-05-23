@@ -5,7 +5,7 @@ $ hypcontrol stop
 $ exit
 </pre>
 
-(with *root* user)
+(as *root* user)
 <pre>
 # cd /opt/
 # tar cfz canopsis.tgz canopsis  --exclude=canopsis/var/lib/mongodb/journal
@@ -13,19 +13,19 @@ $ exit
 
 ## Hot backup
 
-Canopsis have two backup tasks by default:
+Canopsis has two default backup tasks :
 * Config
 * Mongo
 
 Default backups directory is ```~/var/backups```.
 
-There is no backup history, a new backup will erase previous backup.
+There is no backup history : any new backup will erase the previous one.
 
-### BDD: Mongodb
+### Database: Mongodb
 
 Make a zip archive of ```mongodump```.
 
-For launch task:
+To launch task:
 
     runtask task_backup mongo
 
@@ -33,7 +33,7 @@ For launch task:
 
 Make a zip archive of ```~/etc/```.
 
-For launch task:
+To launch task:
 
     runtask task_backup config
 
@@ -42,24 +42,24 @@ For launch task:
 
 Canopsis can be easily restored with two commands.
 
-***You must restore configuration before BDD.***
+***You must restore configuration before the database.***
 
 ### Configuration
 
-In order to restore your configuration file you have to use ```configrestore```tool.
+In order to restore your configuration files, use the ```configrestore```tool.
 
-Stop Canopsis in first.
+Stop Canopsis first :
 
     hypcontrol stop
 
-Restore configurations
+Restore configurations :
 
 	cd ~/var/backups
     configrestore backup_config.zip
 
-### BDD: Mongodb
+### Database: Mongodb
 
-Run Canopsis in first.
+Run Canopsis first.
 
     hypcontrol start
 
@@ -80,7 +80,7 @@ Drop option will purge mongo before restore it. Without it, you will have duplic
     
     mongorestore --drop backup_mongodb
 
-```Mongorestore``` will give you information about restored data.
+```Mongorestore``` will display information about restored data.
 
 And restart every services.
 
