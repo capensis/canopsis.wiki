@@ -15,6 +15,7 @@ use warnings;
 use Net::RabbitFoot;
 use JSON::XS;
 
+my $connector_name = "rrd";
 my $component = "MACHINE_TEST35";
 my $resource = "RESOURCE_TEST";
 my $output = "Refreshing Resource Perf Data";
@@ -25,9 +26,9 @@ my $perf_data_value = 10.8;
 my $perf_data_type = "GAUGE";
 
 my $hash = {
-	"connector_name" => "rrd",
+	"connector_name" => $connector_name,
 	"event_type" => "log",
-	"source_type" => "resource",
+	"source_type" => $resource,
 	"component" => $component,
 	"resource" => $resource,
 	"state" => 0,
@@ -57,7 +58,7 @@ my $channel = $connect->open_channel();
 ###To send many events, put your loops here ...
 $channel->publish(
 	exchange => 'canopsis.events',
-	routing_key => "cli.rrd.log.resource.".$component.".".$resource,
+	routing_key => "cli.".$connector_name.".log.".$resource.".".$component.".".$resource,
 	body => $json,
 );
 ### End of loop ! (rebuild your json in this loop if you want to use it)
