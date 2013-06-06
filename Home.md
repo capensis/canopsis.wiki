@@ -36,6 +36,7 @@
 2. [Send event with PHP](wiki/Send-Event-with-PHP)
 3. [Send event with Python](wiki/Send-Event-with-Python)
 4. [Run report (from cli)](wiki/run_report)
+5. [Send event with Perl](wiki/Send-Event-With-Perl)
 
 ## 4. Develop for canopsis
 ###4.1 Specifications
@@ -45,4 +46,3 @@
 
 ###4.2 Widgets
 1. [Create your own widgets](wiki/Create-your-own-widgets)
-
