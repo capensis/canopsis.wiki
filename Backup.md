@@ -1,3 +1,5 @@
+**/!\ TODO: Update this page, Now backup is in `gz` format ... /!\**
+
 ## Cold Backup
 
 <pre>
