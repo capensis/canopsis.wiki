@@ -1,3 +1,16 @@
+## Draft: Version `201306`
+* Widget wizard refactoring with default and advanced mode
+* Add thumbs for select widget
+* Add perfdata cache (`Redis`) for store plain data and relieve `MongoDB`
+* Compress plain perfdata on all the day
+* Rebuild `consolidation` engine
+* Tweak `tag` engine performance
+* Add widget `Trends`
+* Add widget `Progressbar`
+* Use `MongoDB` aggregator instead map/reduce for `selector` engine
+* Display `ETA` (Estimated Time of Arrival) in trend tooltip of `line_graph`
+* Many bugfixes
+
 ## Version `201303`
 * All JavaScript core is minimized for better load time
 * Rebuild reporting process and time format in webservice exchanges
