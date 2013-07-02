@@ -9,6 +9,7 @@
 * Add widget `Progressbar`
 * Use `MongoDB` aggregator instead map/reduce for `selector` engine
 * Display `ETA` (Estimated Time of Arrival) in trend tooltip of `line_graph`
+* Add avatar personalisation
 * Many bugfixes
 
 ## Version `201303`
