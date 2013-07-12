@@ -7,8 +7,9 @@
 1. [Installation from packages](wiki/Install-from-packages) 
 2. [Installation from sources](wiki/Install-from-sources)
 3. [Reverse proxy with Apache2](wiki/Reverse-proxy-with-Apache2)
-4. [Canopsis on boot](wiki/Canopsis-on-boot)
-5. [Miscellaneous ](wiki/Admin-Howto)
+4. [Reverse proxy with Nginx](wiki/Reverse-proxy-with-Nginx)
+5. [Canopsis on boot](wiki/Canopsis-on-boot)
+6. [Miscellaneous ](wiki/Admin-Howto)
 
 
 ### 2.2 - How to upgrade canopsis
