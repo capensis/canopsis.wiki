@@ -12,6 +12,19 @@
 * Add avatar personalisation
 * Many bugfixes
 
+### Howto Update:
+```
+(`root`)
+pip install --upgrade git+http://github.com/socketubs/ubik.git@0.1
+(`canopsis`)
+hypcontrol stop
+ubik update
+ubik install redis-conf
+ubik upgrade
+hypcontrol start
+pyperfstore2 update
+```
+
 ## Version `201303`
 * All JavaScript core is minimized for better load time
 * Rebuild reporting process and time format in webservice exchanges
