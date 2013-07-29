@@ -14,9 +14,10 @@
 
 ### Howto Update:
 ```
-(`root`)
+# with "root"
 pip install --upgrade git+http://github.com/socketubs/ubik.git@0.1
-(`canopsis`)
+
+# with "canopsis"
 hypcontrol stop
 ubik update
 ubik install redis-conf
