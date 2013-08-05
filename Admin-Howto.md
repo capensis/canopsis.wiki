@@ -40,6 +40,12 @@ you could access to RabbitMQ UI with this url :
 With that, you could see messages in AMQP queues.
 
 ***
+
+## How to list queues from rabbitMQ ?
+
+    rabbitmqctl  list_queues -p canopsis name messages messages_ready messages_unacknowledged
+
+***
 ## How to force db repair on MongoDB ?
 
 ```
