@@ -24,10 +24,7 @@ you can also type:
 
 ## How to force ```perfdata``` rotation ?
 
-    $ python
-    import pyperfstore2
-    manager = pyperfstore2.manager()
-    manager.rotateAll()
+    pyperfstore2 rotate
 
 ***
 
@@ -43,3 +40,19 @@ you could access to RabbitMQ UI with this url :
 With that, you could see messages in AMQP queues.
 
 ***
+## How to force db repair on MongoDB ?
+
+```
+hypcontrol stop
+service rabbitmq-server start
+
+service mongodb start
+mongo canopsis
+
+> db.repairDatabase();
+> exit
+
+python opt/mongodb/filldb.py update
+
+hypcontrol start
+```
