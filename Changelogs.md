@@ -1,4 +1,4 @@
-## Draft: Version `201306`
+## Version `201307`
 * Widget wizard refactoring with default and advanced mode
 * Add thumbs for select widget
 * Add perfdata cache (`Redis`) for store plain data and relieve `MongoDB`
@@ -13,6 +13,7 @@
 * Many bugfixes
 
 ### Howto Update:
+Before process, it's good thing to make a full backup or snapshot.
 ```
 # with "root"
 pip install --upgrade git+http://github.com/socketubs/ubik.git@0.1
