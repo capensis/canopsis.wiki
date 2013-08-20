@@ -30,7 +30,8 @@
 1. [Changelogs](wiki/Changelogs)
 
 ## 3. Web Interface
-1. [API web (draft)](wiki/API-Web)
+1. [API web (draft/maybe outdated)](wiki/API-Web)
+2. [Bind authentication on LDAP (or Active Directory)](wiki/Authentication with LDAP)
 
 ## 4. Utils
 1. [Send event script](wiki/send_event)
