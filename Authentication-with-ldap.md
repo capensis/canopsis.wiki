@@ -17,9 +17,9 @@ For configure LDAP binding, connect with `root` access on webUI and goto `Build 
     User DN: uid=%s,ou=People,dc=canopsis,dc=org
     Domain:
     User filter: (&(uid=%s)(objectclass=inetOrgPerson))
-    Field 'lastname': sn
-    Field 'firstname': givenName
-    Field 'mail': mail
+    Lastname field: sn
+    Firstname field: givenName
+    Mail field: mail
 
 ### Ex: Active Directory
 
@@ -28,6 +28,6 @@ For configure LDAP binding, connect with `root` access on webUI and goto `Build 
     User DN: 
     Domain: canopsis.org
     User filter: (&(objectClass=person)(cn=%s))
-    Field 'lastname': sn
-    Field 'firstname': givenName
-    Field 'mail': mail
+    Lastname field: sn
+    Firstname field: givenName
+    Mail field: mail
