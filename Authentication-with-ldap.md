@@ -8,7 +8,7 @@ Edit `var/www/global_options.js` and add this in `global_options`:
 
 ## Configure LDAP binding
 
-For configure LDAP binding, connect with `root` access on webUI and goto `Build > Accounts > LDAP`.
+For configure LDAP binding, connect with `root` access on webUI and goto `Build > Accounts > Ldap`.
 
 ### Ex: Standard LDAP (OpenLDAP ...)
 
