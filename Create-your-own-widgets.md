@@ -133,3 +133,12 @@ Ext.define('widgets.thirdparty.sample.sample' , {
 	}
 });
 ```
+
+##Deploying your widget
+
+Once your widget is fully functional, you just need to regenerate the minified JavaScript/CSS/... :
+
+```console
+# su - canopsis
+# webcore_minimizer
+```
