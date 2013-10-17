@@ -45,7 +45,7 @@ If package ```xorg-x11-server-Xvfb 1.10.4-6``` is not found, you may try:
 
 ## Environment
 
-    pip install --upgrade git+http://github.com/socketubs/ubik.git@0.1
+    pip install --upgrade git+https://github.com/socketubs/ubik.git@0.1
     useradd -m -d /opt/canopsis -s /bin/bash canopsis    
 
 
