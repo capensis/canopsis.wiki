@@ -4,7 +4,7 @@ Before upgrade, it's recommended to make a snapshot or backup your Canopsis with
 
 ## Upgrade Ubik
 
-With `root` on your system:
+As `root`:
 ```
 pip install --upgrade git+https://github.com/socketubs/ubik.git@0.1
 
@@ -12,7 +12,8 @@ rm /opt/canopsis/bin/ubik
 ln -s $(which ubik) /opt/canopsis/bin/ubik
 ```
 ## Upgrade Canopsis
-Please login on Canopsis environment `su - canopsis`
+Log in as Canopsis:
+`su - canopsis`
 
 ### Stop Canopsis
 ```
