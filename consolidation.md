@@ -32,7 +32,7 @@ Let a metric related to a service [[sla]], you can get the average sla per day i
 
 ## Description
 
-A consolidation generates one metric from at least one aggregation and one consolidation operation.
+A consolidation generates one metric per consolidation operation from at least one aggregation. While consolidation metric component and resource names are customizable, the metric name is the consolidation operation name.
 
 The consolidation operation is applied for every aggregation values at the same position on the abscissa axis. It implies all aggregation must have the same aggregation interval.
 
