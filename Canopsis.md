@@ -39,4 +39,4 @@ A [[Dashboard]] containing [[views|views]] and [[widgets|Widgets]] is provided i
 ## Links:
 * Wiki: https://github.com/capensis/canopsis/wiki/_pages
 * Community: http://www.canopsis.org
-
+* [[Glossary]]
