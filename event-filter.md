@@ -1,18 +1,18 @@
-The engine filter permits to users to choose which events have to be processed by Canopsis.
+The engine filter permits to users to choose which events have to be [[processed|engines]] by [[Canopsis]].
 
 # Filter description
 
 The engine applies filters which are composed of a priority, an action and a rule.
 
 * The priority designates the filter application priority order.
-* The action is DROP or PASS designates respectively if an event which matches with the rule will be deleted or will be processed by Canopsis.
+* The action is DROP or PASS designates respectively if an event which matches with the rule will be deleted or [[processed|engines]] by [[Canopsis]].
 * The rule parses event field values.
 
 # Filter definition
 
 ## Menu
 
-Defining such filters is possible through the view filter accessible from the filter rules menu.
+Definition of such filters is possible through the view filter accessible from the filter rules menu.
 
 [[images/filter_menu.png]]
 
