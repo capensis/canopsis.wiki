@@ -1,15 +1,3 @@
-## How to connect my Nagios/Icinga ?
-
-See this [page](/capensis/canopsis-nagios)
-
-***
-
-## How to connect my Shinken ?
-
-See this [page](/capensis/canopsis/wiki/Shinken)
-
-***
-
 ## How to find BDD Size ?
 
 Open shell with ```Canopsis``` user and type:
