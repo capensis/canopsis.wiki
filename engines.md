@@ -1,7 +1,5 @@
 Canopsis process system events thanks to a set of engines.
 
-[_TOC_]
-
 ## Description
 
 There are two types of engines, asynchronous and synchronous.
