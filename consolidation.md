@@ -32,13 +32,41 @@ Let a metric related to a service [[sla]], you can get the average sla per day i
 
 ## Description
 
-A consolidation generates one metric from at least one aggregation and one consolidation operation.
+A consolidation generates one metric per consolidation operation from at least one aggregation. While consolidation metric component and resource names are customizable, the metric name is the consolidation operation name.
 
 The consolidation operation is applied for every aggregation values at the same position on the abscissa axis. It implies all aggregation must have the same aggregation interval.
 
 ## Example
 
 Let five aggregations A1, A2, A3, A4 and A5 which are respectively mean per day of [[sla]] of all services of one server "S". You can get the general mean per day of S [[sla]] in applying the consolidation operation mean on all aggregations.
+
+## Engine configuration
+
+The engine consolidation is dedicated to calculate consolidations from Canopsis input events.
+
+In order the parameterize such consolidations, let's go to the view consolidation from the consolidation menu.
+
+[[images/consolidation_menu.png]]
+
+The view consolidation allows you to edit/add/delete/search/import/export consolidations.
+
+[[images/consolidation_view.png]]
+
+In editing mode (after double clicking on an existing consolidation or in pushing the button "add"), a wizard with different tabs allows you to configure the consolidation.
+
+The tab "options" permits to set consolidation, component and resource names of the metrics to generate.
+
+[[images/consolidation_options.png]]
+
+The tab "consolidation" defines the aggregation interval and the aggregation/consolidation operations.
+
+[[images/consolidation_consolidation.png]]
+
+Finally, the tab "filter" permits to select metrics to aggregate and to consolidate.
+
+[[images/consolidation_filter.png]]
+
+When you have set up your consolidation, the engine will calculate the consolidation and reveals you number of metrics which have been aggregated and the consolidation time processing.
 
 # Aggregation/Consolidation Operations
 

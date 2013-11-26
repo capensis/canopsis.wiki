@@ -1,11 +1,12 @@
-![Screenshot](https://raw.github.com/capensis/canopsis/develop/screenshots/01.png)
+[[[images/logo_canopsis.png]]](http://www.canopsis.org)
 
-## What this ? Where are we going ?
-`Canopsis` is an open-source hypervisor whose goal is to aggregate informations and events coming from multiple sources to create a global solution for monitoring and resources administration.
+## What is Canopsis ? 
 
-Built to last on top of proven Open Source technologies by and for all IT professionals. It is an event based architecture and it is modular by design. Plug your infrastructure tools like `Syslog`, `Nagios`, [`Shinken`](https://github.com/naparuba/shinken), `...` to `Canopsis` and you're ready to go.
+[Canopsis](http://canopsis.org) is an open-source [hypervisor](http://www.capensis.fr/solutions/hypervision/) whose goal is to [[aggregate/consolidate|consolidation]] information and events (containing [[metrics]] of different types such as performance, availability, etc.) coming from multiple sources to create a global solution for [[monitoring|Dashboard]] and [[administrating|engines]] resources.
 
-We want to integrate to `Canopsis` datas coming from various sources and from differents types (performance, availability, events datas). We should be able to construct dashboards that mix such datas.
+Built to last on top of [proven Open Source technologies by and for all IT professionals](http://www.capensis.fr/solutions/supervision/). It is an event based architecture and it is modular by design. Plug your infrastructure tools like `Syslog`, `Nagios`, [`Shinken`](https://github.com/naparuba/shinken), `...` to [Canopsis](http://canopsis.org) and you're ready to go.
+
+A [[Glossary]] page is also given for better descriptions about canopsis concepts.
 
 ## How to try ?
 
@@ -33,9 +34,9 @@ Or your [`Shinken`](https://github.com/naparuba/shinken):
 
 ## How to use ?
 
-You can see the documentation wiki at https://github.com/capensis/canopsis-doc/wiki
+A [[Dashboard]] containing [[views|views]] and [[widgets|Widgets]] is provided in order to monitor and to [[administer|engines]] resources.
 
 ## Links:
 * Wiki: https://github.com/capensis/canopsis/wiki/_pages
 * Community: http://www.canopsis.org
-
+* [[Glossary]]
