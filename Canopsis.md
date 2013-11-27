@@ -10,21 +10,21 @@ A [[Glossary]] page is also given for better descriptions about canopsis concept
 
 ## How to try ?
 
-You can try `Canopsis` on demo platform:
+You can try Canopsis on demo platform:
 * Master branch (stable): http://demo.canopsis.org
 * Devel branch (unstable): http://demo-devel.canopsis.org
 
 ## How to install ?
 Two ways for install:
 
-Easy way (on `Debian 6`, `CentOS 6`, `Ubuntu 12.04` 64Bits):
+Easy way (on `Debian 6 & ulterior`, `CentOS 6`, `Ubuntu 12.04 & ulterior` 64Bits):
 * https://github.com/capensis/canopsis/wiki/Install-from-packages
 
 And developers way (or unsupported environment):
 * https://github.com/capensis/canopsis/wiki/Install-from-sources
 
 ## How to connect ?
-Now you are ready to deal with `Canopsis`.
+Now you are ready to deal with Canopsis.
 
 You can connect your `Nagios` (or `Icinga`):
 * https://github.com/capensis/canopsis-nagios
@@ -34,9 +34,12 @@ Or your [`Shinken`](https://github.com/naparuba/shinken):
 
 ## How to use ?
 
-A [[Dashboard]] containing [[views|views]] and [[widgets|Widgets]] is provided in order to monitor and to [[administer|engines]] resources.
+A [[Dashboard]] containing [[views]] and [[Widgets]] is provided in order to monitor and to [[administer|engines]] resources.
+
+[[images/dashboard.png]]
 
 ## Links:
 * Wiki: https://github.com/capensis/canopsis/wiki/_pages
 * Community: http://www.canopsis.org
+* Forum (french): http://forums.monitoring-fr.org/index.php/board,127.0.html
 * [[Glossary]]
