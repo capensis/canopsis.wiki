@@ -2,11 +2,11 @@ Canopsis WebUI is available through your navigator. <br>
 Fire up your prefered browser, enter the IP of the server Canopsis has been installed on, port 8082 and you should be able to access it. The default view, called Dashboard, is used to display the various components and resources reports. Although the preferred method to customise content shown by Canopsis is to create additional [[Views]], it's also possible to modify Dashboard. Below I explain how to add a new [[widget|widgets]] on it. (figure 1 shows default dashboard, while figure 2 in contrast shows a customised one).<br><br>
 
 <table width=100%><tr><td align=center>
-<a href=https://raw.github.com/capensis/canopsis-doc/master/default_dashboard.png target=_blank><img src=https://raw.github.com/capensis/canopsis-doc/master/default_dashboard.png width=100%><br>figure 1</a>
+<a href="https://raw.github.com/wiki/capensis/canopsis/images/default_dashboard.png" target=_blank><img src="https://raw.github.com/wiki/capensis/canopsis/images/default_dashboard.png" width=100%><br>figure 1</a>
 <br><br>
 </td><td align=center>
-<a href=https://raw.github.com/capensis/canopsis-doc/master/custom_dashboard.png target=_blank>
-<img src=https://raw.github.com/capensis/canopsis-doc/master/custom_dashboard.png width=100%><br>
+<a href="https://raw.github.com/wiki/capensis/canopsis/images/dashboard.png" target=_blank>
+<img src="https://raw.github.com/wiki/capensis/canopsis/images/dashboard.png" width=100%><br>
 figure 2</a>
 <br><br>
 </td></tr></table>
