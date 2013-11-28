@@ -1,7 +1,5 @@
 Here are the terminology and the different concepts used in Canopsis.
 
-[[_TOC_]]
-
 ## Component
 
 A component is a (virtual) machine which contains a set of [resources](#Resource).
