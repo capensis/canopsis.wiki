@@ -7,7 +7,7 @@ Welcome to the canopsis wiki!
 1. [[Description|Canopsis]]
 2. [[system event Monitoring|Dashboard]]
 3. [[system event Processing|Engines]]
-4. [[system event Metrics]]
+4. [[system event Metrics|Metrics]]
 5. [[Glossary]]
 
 # 2. Installation/Upgrade
