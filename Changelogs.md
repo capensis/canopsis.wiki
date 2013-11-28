@@ -1,3 +1,83 @@
+## Version ``201311``
+
+### New features :
+
+ * Debian 7 (Wheezy) compatibility
+
+ * Dependencies :
+     - Add ChromaJS
+     - Update libevent-devel on RHEL6 (1.4.13-1 -> 1.4.13-4)
+     - libevent-doc 1.4.13-4 and libevent-headers 1.4.13-4 for RHEL6
+     - Redis integration
+     - Python module psutil==1.0.1
+     - Python module python-ldap
+     - openldap-devel for Centos 6, RHEL5 and RHEL6
+
+ * Installation improvements :
+     - Do not erase views permissions on update
+
+ * Engines improvements :
+     - Better use of AMQP
+     - Better MongoDB integration
+     - Add cleaner engine
+     - Refactoring of consolidation
+     - Configure amqp2engines service via ~/etc/amqp2engines.conf
+     - pyperfstore2 and selector engines are now asynchronous
+
+ * New engines :
+     - perfstore2_rotate: performing rotation of perfdata from Redis to MongoDB
+     - event_filter: Filter incoming events according to list of rules (allows the event, or drop it)
+
+ * Aggregation improvements :
+     - SUM operator
+     - Better time interval calculation (option "Round time interval" in Wizard)
+     - Possibility to perform aggregation on perfdata displayed in Text Cell Widget
+
+ * General UI improvements :
+     - Search bar
+     - No Read/Write access to user group on view creation
+     - Import/Export objects (selectors, topologies, views, ...) as JSON
+
+ * Accounts improvements :
+     - Avatar support
+     - Change password support
+     - LDAP based authentication
+     - Possibility to duplicate an account
+
+ * Widgets improvements :
+     - New wizard UI
+     - Customize metrics
+     - Time window offset
+     - Enable/Disable human readable values
+     - Categorized Bar Graph (based on Diagram widget)
+     - Multiple Y axis on Line Graph/Bar Graph
+     - Colorize Y axis with associated curve color
+     - Possibility to have area and line curves in Line Graph
+     - Remove deprecated Pie and Categorized Graph widget (use Diagram widget now)
+     - Custom Warning/Critical threshold in wizard
+     - Text Cell working correctly when Live Reporting is active
+     - Custom name for selectors/topologies in Weather Widget
+     - Show/Hide selector's or topology's name in Weather Widget
+
+
+ * New widgets :
+     - Pogressbar
+     - Trends
+     - Mini chart
+
+ * New views:
+     - Filter rules : configure behavior of event_filter engine
+
+ * Briefcase improvements :
+     - Upload button
+     - Filters
+     - File's extension check
+     - Video/Images/PDF/Unknown files handling
+
+ * More unittests
+
+More than 140 bugfixes.
+
 ## Version `201307`
 * Widget wizard refactoring with default and advanced mode
 * Add thumbs for select widget
