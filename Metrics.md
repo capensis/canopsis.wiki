@@ -1,7 +1,5 @@
 Metrics are measurement data coming from system pollers thanks to supervisors or from Canopsis.
 
-[[_TOC_]]
-
 An example of poller metric is "system" related to a server cpu loading. 
 An example of Canopsis metric is "cps_evt_per_sec" and is used to determinate number of event per second processed by a Canopsis engine.
 
