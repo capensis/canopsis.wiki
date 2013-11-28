@@ -5,9 +5,9 @@ Welcome to the canopsis wiki!
 # 1. What is Canopsis ?
 
 1. [[Description|Canopsis]]
-2. [[Dashboard]]
-3. [[Engines]]
-4. [[Metrics]]
+2. [[system event Monitoring|Dashboard]]
+3. [[system event Processing|Engines]]
+4. [[system event Metrics]]
 5. [[Glossary]]
 
 # 2. Installation/Upgrade
