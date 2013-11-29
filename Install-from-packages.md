@@ -7,7 +7,7 @@
     apt-get update
     apt-get install sudo uuid-runtime curl xvfb bzip2 libbz2-dev bc libevent-dev libxrender1 libfontconfig1 libltdl7 python-pip git-core python-gevent
 
-**/!\ Debian 6 Only, upgrade Pip /!\**
+**/!\ Debian 6 and Ubuntu 10.04 Only, upgrade Pip /!\**
 
     easy_install pip
     rm /usr/bin/pip
