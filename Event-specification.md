@@ -144,3 +144,12 @@ En fonction du type message le nom de la ressource sera:
     'media_bin': contenu_binaire du fichier encode en base64
     'media_type': mime type
     'media_name': nom_media
+
+## Calendar
+    'event_type': 'calendar'
+    'connector':  Nom de la source
+    'ressource':  UID de l'évènement
+    'start':  timestamp du début de l'évènement
+    'end':  timestamp de la fin de l'évènement
+    'all_day' : (True/False)
+    'output' : Titre de l'évènement
