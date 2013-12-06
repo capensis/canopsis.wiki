@@ -1,6 +1,4 @@
-From the [Dashboard](https://github.com/capensis/canopsis-doc/wiki/Dashboard), Views allow to monitor supervisors and administer resources through [Widgets](./Widgets).
-
-[[_TOC_]]
+From the [Dashboard](./Dashboard), Views allow to monitor supervisors and administer resources through [Widgets](./Widgets).
 
 # How to add, remove and modify views
 
