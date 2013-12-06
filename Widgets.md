@@ -1,8 +1,6 @@
 # Description
 Widgets allow to monitor and administer systems in different graph types from a [View](./Views).
 
-[[_TOC_]]
-
 #Types
 
 Here are 14 types of widgets.
@@ -184,4 +182,4 @@ When events are added or edited, it is sent to canopsis over AMQP. It appears on
 
 ### Recurrence rule
 
-Calendar events may also be reccurent : it is possible to repeat any calendar event according to what's known as rrules (see icalendar specification). Event rrule can be specified in the new/edit event window.
+Calendar events may also be reccurent : it is possible to repeat any calendar event according to what's known as rules (see icalendar specification). Event rule can be specified in the new/edit event window.
