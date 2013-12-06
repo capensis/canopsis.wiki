@@ -20,6 +20,7 @@
       'timestamp':         UNIX seconds timestamp (UTC),
       'state':             State (0 (Ok), 1 (Warning), 2 (Critical), 3 (Unknown)),
       'state_type':        State type (O (Soft), 1 (Hard)),
+      'scheduled':         (optional) True if this is a scheduled event
       'last_state_change': (reserved) Last timestamp after state change,
       'previous_state':    (reserved) Previous state (after change),
       'output':            Event message,
