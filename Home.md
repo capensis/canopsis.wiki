@@ -59,9 +59,17 @@ Welcome to the canopsis wiki!
 
 ## 5.1 Specifications
 
+
+### 5.1.1 Engines
+
+1. [[crecord dispatcher]]
+
+### 5.1.2 Miscellaneous
+
 1. [[Event specification]]
 2. [[MongoDb perfstore collection specification|perfdata2]]
 3. [[Trigger specification]]
+
 
 ## 5.2 Widgets
 
