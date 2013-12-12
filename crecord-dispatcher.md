@@ -18,8 +18,8 @@ This method performs the following action as described below:
 
 * This engine works on the beat method witch is called each `self.beat_interval` seconds. Each time this method is called, a database lock is performed on a single document identified by `{crecord_type : 'dispatcher_lock'}`. This lock aims to prevent optional other dispatcher instances to perform the same crecords selection action at the same moment.
 
-* Once dispatcher engine gets database lock, it starts selecting crecords for _dispatch types_ (SLA engine is fed from selectors crecords witch are also targeted to _sla_ engine when necessary). Crecords selection from database is based on following rules : 
- * `crecord_type` is one of the _dispatch types_
+* Once dispatcher engine gets database lock, it starts selecting crecords for **dispatch types** (SLA engine is fed from selectors crecords witch are also targeted to _sla_ engine when necessary). Crecords selection from database is based on following rules : 
+ * `crecord_type` is one of the **dispatch types**
  * crecord is enabled 
  * One of the following is matched for any crecord:
  `next_ready_time` or `last_dispatch_update` property is not set: this means crecord has not been processed yet
