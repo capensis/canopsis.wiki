@@ -63,6 +63,7 @@ Welcome to the canopsis wiki!
 ### 5.1.1 Engines
 
 1. [[crecord dispatcher]]
+2. [[selector]]
 
 ### 5.1.2 Miscellaneous
 
