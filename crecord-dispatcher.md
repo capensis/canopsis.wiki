@@ -2,13 +2,13 @@
 This engine's purpose is to load and tell other engines to process crecords treatment accordingly to their types.
 
 
-##Goals
+## Goals
 Process crecords the way dispatcher engine does allows high availability by instantiating more than one dispatcher engine. Whats more, each crecord task is processed once each time it is selected and is scheduled to a particular date in the future ensuring great process concurrency.
 
-##glossary
+## Glossary
 * _crecords_ are database objects generated thanks to the Canopsis UI, which are engine treatment descriptors. They hold required information to make engines work properly.
 
-* dispatch_types are `['selector', 'consolidation', 'topology', 'derogation']`
+* _dispatch_types_ are `['selector', 'consolidation', 'topology', 'derogation']`
 
 ***
 
