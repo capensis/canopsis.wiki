@@ -9,12 +9,12 @@ Metrics customization options are quite different for Bar graphs and Line Graphs
 * Curve type : [Default, Line, Area]
 * Custom label : The label to be displayed on the graph for the current metric 
 * Curve color : The color of the line
-* Area color : The color of the colored area abov
+* Area color : The color of the colored area below the curve
 * Trend : Defines whether a trend line should be displayed on the graph for this curve
 * Unit : Specifies an unit for the current metric
 * Y axis : Defines the horizontal position of the current metric vertical axis
-* Custom warning threshold : Overrides the warning threshold of the metric
-* Custom critical threshold : Overrides the warning threshold of the metric
+* Custom warning threshold : Custom warning threshold of the metric. When this value is set, it overrides the default warning threshold, and it displays a horizontal line on the graph to help visually see if the curve is above or below the threshold
+* Custom critical threshold : Overrides the critical threshold of the metric, and displays a horizontal line on the graph (like the custom warning threshold option) 
 
 
 ## Bar graph metric options
