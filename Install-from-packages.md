@@ -31,7 +31,7 @@ Disable some services
 
 Install some packages
 
-**/!\ It looks like pip > 1.3 is broken with some ubik's requirements... Tests are running right now to fix that.**
+**/!\ It looks like pip > 1.3 is broken with some ubik's requirements... Tests are running right now to fix that. A workaround is to install the package *python-pip* from the yum repository**
 
     yum install wget make redhat-lsb gcc gcc-c++ zlib-devel ncurses-devel git python-setuptools libevent
     easy_install pip
