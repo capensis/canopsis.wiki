@@ -22,7 +22,7 @@ Disable some services
     
 Install some packages
 
-    yum install wget make redhat-lsb gcc gcc-c++ zlib-devel ncurses-devel git
+    yum install wget make redhat-lsb gcc gcc-c++ zlib-devel ncurses-devel git libcurl-devel
 
 Install xorg-x11-server-Xvfb
 
