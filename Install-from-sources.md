@@ -60,6 +60,8 @@ Log in ```canopsis``` and start it:
     sudo su - canopsis
     hypcontrol start
 
+Now you can login on WebUI: `http://Your_IP:8082` (Login: `root`, Password: `root`)
+
 ## Check installation
 
 You can verify installation: (in ```canopsis``` environment)
