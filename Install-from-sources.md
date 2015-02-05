@@ -48,7 +48,6 @@ You can switch to development branch:
 
 ## Build and install
 
-    cd sources
     sudo ./build-install.sh
 
 If build failed, you can see logs in ```log/``` directory.
