@@ -39,12 +39,15 @@ Clone git repository:
 
     git clone https://github.com/capensis/canopsis.git
     cd canopsis
-    git submodule init
-    git submodule update
 
 You can switch to development branch:
 
     git checkout NRPUIV2
+
+And then retrieve the dependencies:
+
+    git submodule init
+    git submodule update
 
 ## Build and install
 
