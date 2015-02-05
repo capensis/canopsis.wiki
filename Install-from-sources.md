@@ -44,7 +44,7 @@ Clone git repository:
 
 You can switch to development branch:
 
-    git checkout develop
+    git checkout NRPUIV2
 
 ## Build and install
 
