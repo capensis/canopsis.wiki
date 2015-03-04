@@ -5,7 +5,7 @@ Install requirements with ```root``` user.
 ### Debian Like:
 
     apt-get update
-    apt-get install sudo git-core libcurl4-gnutls-dev libncurses5-dev zlib1g-dev python
+    apt-get install sudo git-core libcurl4-gnutls-dev libncurses5-dev python
 
 ### Redhat Like:
 
