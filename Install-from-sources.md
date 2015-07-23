@@ -42,9 +42,9 @@ Clone git repository:
 
 Available branches are:
 
-- master: the more stable version of canopsis Sakura
-- rc: the future of the master version, contains new features. This branch should be almost stable
-- develop: nightly build with latests complete feature. This branch can carry bugs that have to be fixed for new rc release.
+- ``master``: the more stable version of canopsis Sakura
+- ``rc``: the future of the master version, contains new features. This branch should be almost stable
+- ``develop``: nightly build with latests complete feature. This branch can carry bugs that have to be fixed for new rc release.
 
 And then retrieve the dependencies:
 
