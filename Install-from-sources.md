@@ -40,9 +40,11 @@ Clone git repository:
     git clone https://github.com/capensis/canopsis.git
     cd canopsis
 
-You can switch to development branch:
+Available branches are:
 
-    git checkout NRPUIV2
+- master: the more stable version of canopsis Sakura
+- rc: the future of the master version, contains new features. This branch should be almost stable
+- develop: nightly build with latests complete feature. This branch can carry bugs that have to be fixed for new rc release.
 
 And then retrieve the dependencies:
 
@@ -50,7 +52,8 @@ And then retrieve the dependencies:
     git submodule update
 
 ## Build and install
-
+    
+    cd canopsis/source/folder
     sudo ./build-install.sh
 
 If build failed, you can see logs in ```log/``` directory.
@@ -62,7 +65,11 @@ Log in ```canopsis``` and start it:
     sudo su - canopsis
     hypcontrol start
 
-Now you can login on WebUI: `http://Your_IP:8082` (Login: `root`, Password: `root`)
+Check everything started properly:
+
+    hypcontrol status
+
+Now you can login on WebUI: `http://server_adress:8082` (Login: `root`, Password: `root`)
 
 ## Check installation
 
