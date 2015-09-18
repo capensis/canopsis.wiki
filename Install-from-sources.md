@@ -53,8 +53,7 @@ And then retrieve the dependencies:
 
 ## Build and install
     
-    cd canopsis/source/folder
-    sudo ./build-install.sh
+    ./build-install.sh
 
 If build failed, you can see logs in ```log/``` directory.
 
@@ -62,7 +61,7 @@ If build failed, you can see logs in ```log/``` directory.
 
 Log in ```canopsis``` and start it:
 
-    sudo su - canopsis
+    su - canopsis
     hypcontrol start
 
 Check everything started properly:
