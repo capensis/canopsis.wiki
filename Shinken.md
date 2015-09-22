@@ -1,4 +1,4 @@
-The canopsis broker module is natively present in shinken distribution. You nead at least dev version.
+The canopsis broker module is natively present in shinken distribution. You need at least the dev version.
 
 You only need to enable the broker module and at least configure the canopsis host address
 
