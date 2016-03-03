@@ -1,4 +1,0 @@
-canopsis-doc
-============
-
-Canopsis Documentation

@@ -30,12 +30,7 @@ Built to last on top of [proven Open Source technologies by and for all IT profe
 
 # 4. Utils
 
-1. [[Send event script|send_event]]
+1. [[Send event script|send-event]]
 2. [[Send event with PHP]]
 3. [[Send event with Python]]
 4. [[Send event with Perl]]
-
-# 5. Links
-
-1. [Gitlab](https://git.canopsis.net/)
-2. [Documentation](https://canopsis.readthedocs.org)
