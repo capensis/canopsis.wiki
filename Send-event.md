@@ -1,5 +1,3 @@
-# Send event script
-
 With ```send_event``` command you can send event (via webservice) to Canopsis.
 
 ## Authentication key
