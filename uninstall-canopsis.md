@@ -1,7 +1,7 @@
-uninstall canopsis: (execute as ```root```)
+## Uninstall Canopsis
 
-    pkill -9 -u canopsis  
-    userdel canopsis  
-    rm -Rf /opt/canopsis  
-    rm /etc/init.d/canopsis
+Run the following command as root, from the repository:
 
+```
+# ./build-install.sh -c
+```

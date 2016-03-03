@@ -1,33 +1,33 @@
-## Allow plain authentication
+## Configure authentication provider
 
-**Warning:** For use external authentication password must be transmitted in plain format to the API. You must configure HTTPS for more security.
+Edit the file ``~canopsis/etc/webserver.conf``:
 
-Edit `var/www/global_options.js` and add this in `global_options`:
+```ini
+# ...
 
-    auth_plain: true
+[auth]
 
-## Configure LDAP binding
+providers=authkey,ldap
 
-For configure LDAP binding, connect with `root` access on webUI and goto `Build > Accounts > Ldap`.
+# ...
+```
 
-### Ex: Standard LDAP (OpenLDAP ...)
+Then restart the webserver with:
 
-    URI: ldap://<YOUR_SERVER>
-    Base DN: ou=People,dc=canopsis,dc=org
-    User DN: uid=%s,ou=People,dc=canopsis,dc=org
-    Domain:
-    User filter: (&(uid=%s)(objectclass=inetOrgPerson))
-    Lastname field: sn
-    Firstname field: givenName
-    Mail field: mail
+```
+# su - canopsis
+$ service webserver restart
+```
 
-### Ex: Active Directory
+## Configure web interface
 
-    URI: ldap://<YOUR_SERVER>
-    Base DN: cn=Users,dc=canopsis,dc=org
-    User DN: 
-    Domain: canopsis.org
-    User filter: (&(objectClass=person)(cn=%s))
-    Lastname field: sn
-    Firstname field: givenName
-    Mail field: mail
+1. In the menu ``Authentication Systems``, open the form ``Auth Systems``
+2. Add a new authentication system, and select ``ldapconfig``
+3. Reload the interface
+4. Open the form ``Authentication Systems / LDAP``
+
+Some attributes **MUST** be mapped in the ``Attributes`` tab:
+
+ - ``firstname``
+ - ``lastname``
+ - ``mail``

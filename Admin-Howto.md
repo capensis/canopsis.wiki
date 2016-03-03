@@ -1,52 +1,42 @@
-## How to find BDD Size ?
+## Credentials
 
-Open shell with ```Canopsis``` user and type:
+You can change most of the credentials before running the ``build-install.sh`` by
+editing the file: ``sources/build-control/config.sh``.
 
-    cps_mongostat
+### Web Interface
 
-you can also type:
+Host: ``http://localhost:8082/``
 
-    du -hcs var/lib/mongodb/*
+Accounts:
 
-***
+ - user: ``root``, password: ``root``
+ - user: ``canopsis``, password: ``canopsis``
 
-## How to force ```perfdata``` rotation ?
+### RabbitMQ Interface
 
-    pyperfstore2 rotate
+Host: ``http://localhost:15672/``
 
-***
+Account:
 
-## How to access to rabbitMQ UI ?
+ - user: ``cpsrabbit``
+ - password: ``canopsis``
 
-you could access to RabbitMQ UI with this url :
+### MongoDB Shell
 
-[http://IP_CANOPSIS_SERVER:55672](http://IP_CANOPSIS_SERVER:55672)
+Databases:
 
-* login : guest
-* mdp : guest
+ - name: ``admin``, user: ``admin``, password: ``admin``
+ - name: ``canopsis``, user: ``cpsmongo``, password: ``canopsis``
 
-With that, you could see messages in AMQP queues.
+## Logs
 
-***
+Logs are stored in the folder ``~canopsis/var/log/``.
 
-## How to list queues from rabbitMQ ?
+## Package managment
 
-    rabbitmqctl  list_queues -p canopsis name messages messages_ready messages_unacknowledged
+The ``build-install.sh`` register informations about installed components in:
+``~canopsis/var/lib/pkgmgr/packages``.
 
-***
-## How to force db repair on MongoDB ?
+## Configuration
 
-```
-hypcontrol stop
-service rabbitmq-server start
-
-service mongodb start
-mongo canopsis
-
-> db.repairDatabase();
-> exit
-
-python opt/mongodb/filldb.py update
-
-hypcontrol start
-```
+Canopsis configuration is located in ``~canopsis/etc``.
