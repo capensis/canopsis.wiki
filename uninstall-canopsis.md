@@ -1,4 +1,4 @@
-## Uninstall Canopsis
+# Uninstall Canopsis
 
 Run the following command as root, from the repository:
 
